@@ -37,6 +37,8 @@ Database: PostgreSQL
 API: RESTful APIs
 Tools & Utilities: Maven, Postman, Git & GitHub
 
+will add some ai-features like ai-based waiting time prediction or ai-powered healthcare chatbot.
+
 
 🔄 Workflow
 Patient books an appointment.
